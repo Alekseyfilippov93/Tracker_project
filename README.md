@@ -95,7 +95,6 @@ Authorization: Bearer <token>
 ```
 
 #### Эндпоинты
-
 - GET /api/habits/ — список привычек пользователя
 - POST /api/habits/ — создать привычку
 - PATCH /api/habits/{id}/ — обновить
@@ -103,7 +102,6 @@ Authorization: Bearer <token>
 - GET /api/habits/public/ — публичные привычки
 
 ## Тесты
-
 ```
 python manage.py test habits
 ```
